@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>lapel.pro</title>
-<meta name="description" content="Lapel is a smart AI pin for CXOs and senior leaders. It sees and hears your in-person meetings and files decisions, owners and follow-ups on your calendar. Founding pilot open to 10 leaders in Delhi NCR.">
+<meta name="description" content="Lapel is a smart AI pin for CXOs and senior leaders. It sees and hears your in-person meetings and files decisions, owners and follow-ups on your calendar. Early access open to 10 leaders, shipping worldwide.">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-M2PJDRMN6S"></script>
 <script>
@@ -229,7 +229,20 @@ h1 .line:nth-child(2) > span{animation-delay:.12s}
 .terms li{padding:14px 0;border-top:1px solid rgba(236,230,218,.2)}
 .terms .mono{display:block;color:rgba(236,230,218,.6);font-size:10.5px;margin-bottom:3px}
 .terms b{font-family:var(--display);font-weight:500;font-size:19px;line-height:1.25;letter-spacing:-.01em}
-.vows{margin-top:26px;max-width:560px;font-size:15px;color:rgba(236,230,218,.8);display:grid;gap:7px}
+.seat-note{color:rgba(236,230,218,.62);font-size:10.5px;margin-top:4px}
+.seats i.taken{background:rgba(255,176,74,.16);border-color:var(--amber)}
+.seats i.taken::after{opacity:1;animation:none;box-shadow:0 0 8px 1px rgba(255,176,74,.6)}
+.terms li.wide{grid-column:1/-1}
+.gets-h{font-family:var(--display);font-weight:600;font-size:17px;letter-spacing:-.01em;margin-top:30px}
+.founder{display:flex;gap:14px;align-items:center;margin-top:28px;max-width:560px;padding-top:20px;border-top:1px solid rgba(236,230,218,.2)}
+.mono-av{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--bone);color:var(--ink);font-weight:600;font-size:14px;letter-spacing:.02em}
+.founder p{font-size:14.5px;line-height:1.5;color:rgba(236,230,218,.75)}
+.founder b{display:block;color:var(--bone);font-weight:600;font-size:15.5px}
+.cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:6px}
+.cta-row .btn{margin-top:0}
+.demo{color:var(--bone);font-size:15px;text-underline-offset:5px;opacity:.85}
+.demo:hover{opacity:1}
+.vows{margin-top:12px;max-width:560px;font-size:15px;color:rgba(236,230,218,.8);display:grid;gap:7px}
 .vows p{display:grid;grid-template-columns:18px 1fr;gap:8px}
 .vows p::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--amber);margin-top:.62em}
 .vows b{color:var(--bone);font-weight:500}
@@ -248,7 +261,7 @@ input:focus,select:focus{outline:0;border-bottom-color:var(--amber)}
 input[aria-invalid="true"],select[aria-invalid="true"]{border-bottom-color:#ff8f7a}
 form .btn{justify-self:start;margin-top:6px}
 .req{color:var(--amber);font-weight:600}
-.dpn{font-size:12.5px;line-height:1.55;color:rgba(236,230,218,.66);display:grid;gap:6px;border-top:1px solid rgba(236,230,218,.14);padding-top:14px}
+.dpn{font-size:12.5px;line-height:1.55;color:rgba(236,230,218,.66);border-top:1px solid rgba(236,230,218,.14);padding-top:14px}
 .dpn b{color:var(--bone);font-weight:600}
 .dpn a,.consent a,footer a{color:var(--bone);text-underline-offset:3px}
 .nowrap{white-space:nowrap}
@@ -287,6 +300,28 @@ body.legal-open{overflow:hidden}
 #notice{font-size:14.5px;line-height:1.5;min-height:1.5em}
 #notice.err{color:#ffb3a3}
 #notice.ok{color:var(--amber)}
+/* light application card */
+#apply{color-scheme:light;background:var(--paper);color:var(--ink);border:1px solid rgba(255,255,255,.6);box-shadow:0 40px 80px -40px rgba(0,0,0,.75);backdrop-filter:none}
+#apply h3{color:var(--ink)}
+#apply p.hint{color:rgba(17,18,21,.66)}
+#apply label{color:rgba(17,18,21,.62)}
+#apply input,#apply select{color:var(--ink);border-bottom-color:rgba(17,18,21,.28)}
+#apply select{background-image:linear-gradient(45deg,transparent 50%,var(--ink) 50%),linear-gradient(135deg,var(--ink) 50%,transparent 50%)}
+#apply input::placeholder{color:rgba(17,18,21,.35)}
+#apply input:focus,#apply select:focus{border-bottom-color:var(--ink)}
+#apply input[aria-invalid="true"],#apply select[aria-invalid="true"]{border-bottom-color:#a5502a}
+#apply .req{color:#b8690a}
+#apply .dpn{color:rgba(17,18,21,.6);border-top-color:rgba(17,18,21,.14)}
+#apply .dpn a,#apply .consent a,#apply .demo{color:var(--ink)}
+#apply .consent{color:var(--ink)}
+#apply .consent input{accent-color:var(--ink)}
+#apply .consent input[aria-invalid="true"]{outline-color:#a5502a}
+#apply .btn{background:var(--ink);color:var(--paper)}
+#apply .btn:hover{box-shadow:0 14px 30px -12px rgba(0,0,0,.45)}
+#apply #notice.err{color:#a5502a}
+#apply #notice.ok{color:#3f6b33}
+#apply :focus-visible{outline-color:var(--ink)}
+
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;margin-top:clamp(40px,7vh,80px);padding-top:18px;border-top:1px solid rgba(236,230,218,.2);color:rgba(236,230,218,.6);font-size:11px}
 
 /* ---------- motion ---------- */
@@ -332,25 +367,25 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;m
 
 <div class="bar">
   <a class="mark" href="#pin" aria-label="Lapel, back to top"><i></i>lapel</a>
-  <a class="ghost" href="#pilot">Apply for the pilot</a>
+  <a class="ghost" href="#pilot">Apply for early access</a>
 </div>
 
 <nav class="rail" aria-label="Sections">
   <a href="#pin" class="on"><span>01 The pin</span></a>
   <a href="#brief"><span>02 What you get</span></a>
   <a href="#qa"><span>03 Questions</span></a>
-  <a href="#pilot"><span>04 The pilot</span></a>
+  <a href="#pilot"><span>04 Early access</span></a>
 </nav>
 
 <!-- ============ 01 THE PIN ============ -->
 <section class="fold" id="pin">
   <div class="wrap hero">
     <div>
-      <p class="eyebrow mono"><b>Founding pilot</b><span>For CXOs and senior leaders</span><span>Delhi NCR</span></p>
+      <p class="eyebrow mono"><b>Early access</b><span>For CXOs and senior leaders</span><span>Ships worldwide</span></p>
       <h1 aria-label="The leader's second memory."><span class="line"><span>The leader&rsquo;s</span></span><span class="line"><span><em>second memory.</em></span></span></h1>
       <p class="lede">Lapel is a smart AI pin for CXOs and senior leaders, the people who run the room. It sees and hears your in-person meetings, understands them, and files one page on your calendar: what was decided, who owes what, and the follow-up, ready to send.</p>
       <div class="actions">
-        <a class="btn" href="#pilot">Apply for the pilot</a>
+        <a class="btn" href="#pilot">Apply for early access</a>
         <a class="link" href="#brief">See what you get</a>
       </div>
       <div class="specs mono">
@@ -505,49 +540,54 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;m
     <div>
       <p class="mono" style="color:rgba(17,18,21,.5);margin-bottom:20px">Questions</p>
       <h2>What leaders <em>ask first.</em></h2>
-      <p class="sub">Straight answers on recording, privacy and the pilot.</p>
+      <p class="sub">Straight answers on recording, privacy and early access.</p>
     </div>
     <div class="faq">
       <details open><summary>Does everyone know they are being recorded?</summary><p>Yes. A light on the pin is on whenever Lapel is recording, and we ask you to tell the room. Lapel is not built for secret recording.</p></details>
       <details><summary>What if my company does not allow recording?</summary><p>We give you a short policy note for your legal and IT teams. You choose which meetings Lapel joins.</p></details>
       <details><summary>Does it recognise faces?</summary><p>No. Lapel knows who was in a meeting from your calendar and from what you tell it.</p></details>
-      <details><summary>Which calendars does it work with?</summary><p>The pilot starts with Google Calendar and Outlook. Tell us what you use when you apply.</p></details>
+      <details><summary>Which calendars does it work with?</summary><p>Early access starts with Google Calendar and Outlook. Tell us what you use when you apply.</p></details>
       <details><summary>Which languages does it understand?</summary><p>English, Hindi and Hinglish.</p></details>
       <details><summary>Does it work for online meetings?</summary><p>Lapel is built for in-person meetings, the ones other tools miss.</p></details>
       <details><summary>How does it stay on my jacket?</summary><p>A magnetic clasp holds it through the fabric. There is no needle, so it leaves no mark.</p></details>
-      <details><summary>Is the pilot pin the final product?</summary><p>No. The pilot uses an early pin. The final pin is being designed, and pilot members get first claim on it.</p></details>
-      <details><summary>What happens to my data if I leave the pilot?</summary><p>We delete it when you ask, and confirm in writing.</p></details>
+      <details><summary>Is this the final pin?</summary><p>No. Early members get an early build, theirs to keep, and first claim on the final design when it is ready.</p></details>
+      <details><summary>What happens to my data if I stop using Lapel?</summary><p>We delete it when you ask, and confirm in writing.</p></details>
     </div>
   </div>
 </section>
 
-<!-- ============ 04 THE PILOT ============ -->
+<!-- ============ 04 EARLY ACCESS ============ -->
 <section class="fold" id="pilot">
   <div class="wrap">
     <div class="two" style="align-items:start">
       <div>
-        <p class="mono" style="color:var(--amber);margin-bottom:20px">The founding pilot</p>
-        <h2>Ten seats. <em>By application.</em></h2>
-        <div class="seats" role="img" aria-label="Ten pilot seats">
+        <p class="mono" style="color:var(--amber);margin-bottom:20px">Early access</p>
+        <h2>The first ten pins. <em>By application.</em></h2>
+        <div class="seats" id="seats" role="img" aria-label="Ten pins in the first batch">
           <i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i><i style="--n:6"></i><i style="--n:7"></i><i style="--n:8"></i><i style="--n:9"></i>
         </div>
+        <p class="seat-note mono" id="seat-note">Ten pins in the first batch</p>
         <ul class="terms">
           <li><span class="mono">Who</span><b>CXOs, founders and senior leaders</b></li>
-          <li><span class="mono">How long</span><b>Four weeks</b></li>
-          <li><span class="mono">Where</span><b>Delhi NCR</b></li>
-          <li><span class="mono">Fee</span><b>₹9,999. Full refund if it does not earn its place.</b></li>
+          <li><span class="mono">Ships</span><b>December 2026</b></li>
+          <li><span class="mono">Where</span><b>Delhi NCR first. Shipping worldwide.</b></li>
+          <li><span class="mono">Price</span><b>&#8377;9,999 in India, $150 outside</b></li>
+          <li class="wide"><span class="mono">Early price</span><b>40% below launch price. Full refund if it does not earn its place.</b></li>
         </ul>
+
+        <h3 class="gets-h">What early members get</h3>
         <div class="vows">
-          <p><span><b>You decide where it goes.</b> Lapel records only the meetings you wear it to.</span></p>
-          <p><span><b>No face recognition.</b> It learns who was present from your calendar and from you.</span></p>
-          <p><span><b>Delete on request.</b> Ask once and your data is removed, confirmed in writing.</span></p>
-          <p><span><b>First claim on the final pin.</b> The pilot unit is an early build, on loan.</span></p>
+          <p><span><b>The pin, yours to keep.</b> An early build, with first claim on the final design.</span></p>
+          <p><span><b>A direct line to the founder.</b> WhatsApp, not a support queue.</span></p>
+          <p><span><b>A weekly 15-minute check-in.</b> For your first four weeks, to set it up around your meetings.</span></p>
+          <p><span><b>A say in the final pin.</b> What it does, and how it looks on you.</span></p>
+          <p><span><b>The early price, locked.</b> 40% below what Lapel will cost at launch.</span></p>
         </div>
       </div>
 
       <form id="apply" novalidate>
-        <h3>Apply for a seat</h3>
-        <p class="hint">Tell us your role and your week. If there is a fit, the founder calls you within two working days. Questions first? Write to <a href="mailto:rohit@lapel.pro" style="color:var(--bone);text-underline-offset:3px">rohit@lapel.pro</a>.</p>
+        <h3>Apply for early access</h3>
+        <p class="hint">Tell us your role and your week. If there is a fit, I will call you within two working days.</p>
         <div class="row">
           <div class="field"><label for="f-name">Full name <b class="req" aria-hidden="true">*</b></label><input id="f-name" name="name" autocomplete="name" required></div>
           <div class="field"><label for="f-role">Company and role <b class="req" aria-hidden="true">*</b></label><input id="f-role" name="role" autocomplete="organization-title" required></div>
@@ -561,22 +601,22 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;m
             <option value="">Choose one</option><option>0 to 5</option><option>6 to 10</option><option>11 to 20</option><option>More than 20</option>
           </select>
         </div>
-        <div class="dpn" id="dpn">
-          <p><b>How we use these details.</b> We use your name, company and role, work email, phone and meeting count only to review your application and contact you about the pilot. Applications reach us through Formspree, a form service based in the US. We keep them for up to 12 months, or less if you ask.</p>
-          <p>You can withdraw consent, or ask us to correct or delete your details, at any time by writing to <span class="nowrap">rohit@lapel.pro</span>. You can also complain to the Data Protection Board of India. <a href="#privacy">Privacy Policy</a> · <a href="#terms">Pilot Terms</a></p>
-        </div>
+        <p class="dpn" id="dpn">We use these details only to review your application and contact you about it, and keep them for up to 12 months. You can withdraw consent or ask us to delete them at any time at <span class="nowrap">rohit@lapel.pro</span>. <a href="#privacy">Privacy Policy</a> · <a href="#terms">Early Access Terms</a></p>
         <label class="consent" for="f-consent">
-          <input id="f-consent" name="consent" type="checkbox" value="Yes, agreed to the Privacy Policy (version of 11 November 2026)" required aria-describedby="dpn">
+          <input id="f-consent" name="consent" type="checkbox" value="Yes, agreed to the Privacy Policy (version of 28 November 2026)" required aria-describedby="dpn">
           <span>I agree to Lapel using my details for this purpose, as set out in the <a href="#privacy">Privacy Policy</a>. <b class="req" aria-hidden="true">*</b></span>
         </label>
-        <button class="btn" type="submit">Apply for the pilot</button>
+        <div class="cta-row">
+          <button class="btn" type="submit">Apply for early access</button>
+          <a class="demo" href="https://calendly.com/rohitraj2496" target="_blank" rel="noopener">Or book a 15-minute demo</a>
+        </div>
         <p class="hint" style="margin:0;font-size:12.5px"><b class="req" aria-hidden="true">*</b> Required</p>
         <p id="notice" role="status" aria-live="polite"></p>
       </form>
     </div>
 
     <footer class="mono">
-      <span>lapel · Made in India</span><span><a href="#privacy">Privacy Policy</a> · <a href="#terms">Pilot Terms</a> · <button type="button" class="linkbtn" id="cookie-settings">Cookie settings</button></span><span class="contact">Contact: <a href="mailto:rohit@lapel.pro">rohit@lapel.pro</a> · WhatsApp <a href="https://wa.me/917011468325" target="_blank" rel="noopener">+91 70114 68325</a></span>
+      <span>lapel · Made in India</span><span><a href="#privacy">Privacy Policy</a> · <a href="#terms">Early Access Terms</a> · <button type="button" class="linkbtn" id="cookie-settings">Cookie settings</button></span><span class="contact">Contact: <a href="mailto:rohit@lapel.pro">rohit@lapel.pro</a> · WhatsApp <a href="https://wa.me/917011468325" target="_blank" rel="noopener">+91 70114 68325</a></span>
     </footer>
   </div>
 </section>
@@ -592,9 +632,9 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;m
 <div class="legal" id="privacy" role="dialog" aria-modal="true" aria-labelledby="privacy-h" hidden>
   <a class="close" href="#pilot">Close</a>
   <article>
-    <p class="kicker">Last updated 11 November 2026</p>
+    <p class="kicker">Last updated 28 November 2026</p>
     <h2 id="privacy-h">Privacy Policy</h2>
-    <p class="lead">Lapel is a pin that sees and hears meetings, so how we handle personal data is part of the product. This policy covers this website, applications to the founding pilot, and the pin and app used during the pilot.</p>
+    <p class="lead">Lapel is a pin that sees and hears meetings, so how we handle personal data is part of the product. This policy covers this website, applications for early access, and the pin and app that early members use.</p>
 
     <h3>Who we are</h3>
     <p>Lapel is operated by <span class="fill">[legal name of the operator]</span>, <span class="fill">[registered address]</span>, India. For this policy we are the Data Fiduciary under India&rsquo;s Digital Personal Data Protection Act, 2023 and the Digital Personal Data Protection Rules, 2025.</p>
@@ -603,27 +643,27 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;m
     <h3>1. When you apply on this website</h3>
     <div class="tw"><table>
       <tr><th>What we collect</th><td>Full name, company and role, work email, phone or WhatsApp number, and, if you choose, how many in-person meetings you have in a typical week. We also record that you ticked the consent box, and when.</td></tr>
-      <tr><th>Why</th><td>To review your application, decide whether the pilot fits you, and contact you about it. Nothing else.</td></tr>
+      <tr><th>Why</th><td>To review your application, decide whether early access fits you, and contact you about it. Nothing else.</td></tr>
       <tr><th>Basis</th><td>Your consent, given by ticking the box on the form.</td></tr>
-      <tr><th>Who handles it</th><td>Formspree, a form service based in the United States, receives the form and passes it to us. Only the founding team can see applications.</td></tr>
-      <tr><th>How long we keep it</th><td>Up to 12 months after you apply, then we delete it. If you join the pilot, section 2 applies.</td></tr>
+      <tr><th>Who handles it</th><td>Formspree, a form service based in the United States, receives the form and passes it to us. Only the Lapel team can see applications.</td></tr>
+      <tr><th>How long we keep it</th><td>Up to 12 months after you apply, then we delete it. If you join early access, section 2 applies.</td></tr>
     </table></div>
     <p><b>Analytics.</b> We use Google Analytics to count visits and see how people find and use this page. It loads when you open the page, sets cookies, and sends Google details such as your device, browser, approximate location and the pages you view. We use it only to improve the site, and we do not use advertising cookies. You can opt out at any time with Cookie settings at the bottom of the page; after that, Google Analytics stops collecting data from your browser.</p>
     <p>To display the page, your browser also loads fonts from Google Fonts and code from cdnjs, and those services see your IP address as part of delivering them.</p>
 
-    <h3>2. If you join the pilot</h3>
+    <h3>2. If you join early access</h3>
     <div class="tw"><table>
       <tr><th>What the pin captures</th><td>Audio, and still images of what is in front of you (such as a whiteboard, a slide, a screen or a document), only during the meetings you choose to wear it in. A light on the pin is on whenever it is capturing.</td></tr>
       <tr><th>What we create from it</th><td>Transcripts, meeting briefs (decisions, owners, deadlines, open questions), drafted follow-up messages, and a searchable record so you can ask about past meetings.</td></tr>
       <tr><th>Calendar</th><td>With your permission, we read the titles, times and invitees of your meetings to match each one to a brief, and we add the brief to that calendar event. You can remove this permission at any time.</td></tr>
-      <tr><th>Why</th><td>To provide the pilot service to you, fix problems with it, and learn whether it is useful.</td></tr>
-      <tr><th>Who handles it</th><td>Cloud hosting, speech-to-text and AI model providers process meeting data on our behalf, under contract. We will list them by name before your pilot starts. Some may process data outside India, which the law allows except in countries the Government restricts.</td></tr>
-      <tr><th>How long we keep it</th><td>For the length of the pilot and 30 days after it ends, unless you ask us to keep it longer or delete it sooner.</td></tr>
+      <tr><th>Why</th><td>To provide the service to you, fix problems with it, and learn whether it is useful.</td></tr>
+      <tr><th>Who handles it</th><td>Cloud hosting, speech-to-text and AI model providers process meeting data on our behalf, under contract. We will list them by name before your pin ships. Some may process data outside India, which the law allows except in countries the Government restricts.</td></tr>
+      <tr><th>How long we keep it</th><td>For as long as you use Lapel and 30 days after you stop, unless you ask us to keep it longer or delete it sooner.</td></tr>
     </table></div>
     <p><b>What we do not do.</b> We do not use face recognition. We do not sell personal data or use it for advertising. We do not use your meeting content to train AI models.</p>
 
     <h3>3. People in your meetings</h3>
-    <p>The people you meet are not our users, but the pin captures their words and, sometimes, their image. We ask every pilot member to:</p>
+    <p>The people you meet are not our users, but the pin captures their words and, sometimes, their image. We ask every early member to:</p>
     <ul>
       <li>tell the people in the room that Lapel is on, using the short notice we provide;</li>
       <li>switch it off if anyone objects, and follow their own company&rsquo;s recording policy;</li>
@@ -656,27 +696,27 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;m
 <div class="legal" id="terms" role="dialog" aria-modal="true" aria-labelledby="terms-h" hidden>
   <a class="close" href="#pilot">Close</a>
   <article>
-    <p class="kicker">Last updated 11 November 2026</p>
-    <h2 id="terms-h">Pilot Terms</h2>
-    <p class="lead">These terms apply to the Lapel founding pilot. They sit alongside our <a href="#privacy">Privacy Policy</a>.</p>
+    <p class="kicker">Last updated 28 November 2026</p>
+    <h2 id="terms-h">Early Access Terms</h2>
+    <p class="lead">These terms apply to Lapel early access. They sit alongside our <a href="#privacy">Privacy Policy</a>.</p>
 
-    <h3>1. The pilot</h3>
-    <p>The founding pilot runs for four weeks, in Delhi NCR, for up to ten participants chosen by application. Applying does not guarantee a place.</p>
+    <h3>1. Early access</h3>
+    <p>Early access is open to up to ten people, chosen by application, for the first batch of pins. We start in Delhi NCR and ship to early members outside India too. Applying does not guarantee a place.</p>
 
-    <h3>2. Fee and refund</h3>
-    <p>The pilot fee is &#8377;9,999. If you tell us before the pilot ends, or within 7 days after it ends, that Lapel did not earn its place, we refund the full fee. No reason is needed.</p>
+    <h3>2. Price and refund</h3>
+    <p>The early access price is &#8377;9,999 in India, or US$150 outside India, which is 40% below the planned launch price. If, within 30 days of receiving your pin, you tell us that Lapel did not earn its place and return the pin, we refund the full price. No reason is needed.</p>
 
     <h3>3. The pin</h3>
-    <p>The pin is an early prototype, lent to you for the pilot. It belongs to us and is to be returned when the pilot ends. As a prototype it may be bulkier than the final design, need charging often, or fail. It is provided as is, without warranties.</p>
+    <p>Your pin is yours to keep. It is an early build: it may be bulkier than the final design, need charging often, or fail, and it is provided as is, without warranties. Early members get first claim on the final design when it is ready.</p>
 
     <h3>4. Using Lapel lawfully</h3>
     <p>You are responsible for how you use the pin. You agree to tell the people in your meetings that Lapel is on, switch it off if anyone objects, follow your employer&rsquo;s policies and the law, and never use it covertly or where recording is not allowed.</p>
 
     <h3>5. Your content</h3>
-    <p>Your recordings, transcripts and briefs belong to you. You allow us to process them only to provide the pilot to you, as described in the Privacy Policy.</p>
+    <p>Your recordings, transcripts and briefs belong to you. You allow us to process them only to provide the service to you, as described in the Privacy Policy.</p>
 
     <h3>6. Liability</h3>
-    <p>To the extent the law allows, our total liability to you for the pilot is limited to the fee you paid.</p>
+    <p>To the extent the law allows, our total liability to you is limited to the price you paid.</p>
 
     <h3>7. Law</h3>
     <p>These terms are governed by the laws of India. Courts in New Delhi have jurisdiction.</p>
@@ -864,6 +904,16 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;m
     }, {rootMargin:"-45% 0px -45% 0px"});
     folds.forEach(function(f){ io.observe(f); });
   }
+
+  /* ---- early access seats: set PINS_CLAIMED to the number of confirmed early members ---- */
+  (function(){
+    var PINS_CLAIMED = 0, TOTAL = 10;
+    var seats = document.querySelectorAll("#seats i"), note = document.getElementById("seat-note"), wrap = document.getElementById("seats");
+    if(!PINS_CLAIMED || !note) return;
+    for(var k = 0; k < Math.min(PINS_CLAIMED, TOTAL); k++) seats[k].classList.add("taken");
+    note.textContent = PINS_CLAIMED + " of " + TOTAL + " claimed";
+    wrap.setAttribute("aria-label", PINS_CLAIMED + " of " + TOTAL + " pins claimed");
+  })();
 
   /* ---- privacy policy and terms ---- */
   (function(){
